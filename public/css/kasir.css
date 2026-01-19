@@ -1,0 +1,200 @@
+/* =========================
+   LAYOUT UTAMA KASIR
+========================= */
+.kasir-layout {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+/* =========================
+   KIRI : TABEL
+========================= */
+.kasir-left {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+/* =========================
+   TABEL KASIR
+========================= */
+.kasir-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* 🔥 penting */
+    font-size: 15px;
+}
+
+.kasir-table th,
+.kasir-table td {
+    border: 1px solid #e2e8f0;
+    padding: 10px 8px;
+    vertical-align: middle;
+}
+
+/* HEADER */
+.kasir-table th {
+    background-color: #2f855a;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* PRODUK */
+.kasir-table td:first-child {
+    text-align: left;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+/* SATUAN */
+.kasir-table td:nth-child(2) {
+    text-align: center;
+    width: 80px;
+}
+
+/* HARGA & SUBTOTAL (ANTI MEKAR) */
+.kasir-table td:nth-child(3),
+.kasir-table td:nth-child(5) {
+    text-align: right;
+    white-space: nowrap;
+    width: 120px;
+    font-weight: 500;
+}
+
+/* QTY */
+.kasir-table td:nth-child(4) {
+    text-align: center;
+    width: 90px;
+}
+
+/* AKSI */
+.kasir-table td:nth-child(6) {
+    text-align: center;
+    width: 70px;
+}
+
+/* =========================
+   INPUT QTY
+========================= */
+.qty-input {
+    width: 60px;
+    padding: 6px;
+    text-align: center;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+}
+
+/* =========================
+   TOMBOL DELETE
+========================= */
+.btn-delete {
+    background: #e53e3e;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.btn-delete:hover {
+    background: #c53030;
+}
+
+/* =========================
+   KANAN : FORM BAYAR
+========================= */
+.kasir-right {
+    position: sticky;
+    top: 20px;
+    background: #f0fff4;
+    padding: 22px;
+    border-radius: 14px;
+    border: 2px solid #2f855a;
+}
+
+/* TOTAL */
+.kasir-right h3 {
+    font-size: 26px;
+    margin: 8px 0 15px;
+    color: #22543d;
+}
+
+/* =========================
+   INPUT BAYAR
+========================= */
+.input-bayar {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 20px;
+    border: 2px solid #2f855a;
+    border-radius: 8px;
+    outline: none;
+    margin-top: 6px;
+}
+
+.input-bayar:focus {
+    border-color: #22543d;
+    box-shadow: 0 0 0 2px rgba(47, 133, 90, 0.2);
+}
+
+/* =========================
+   TOMBOL BAYAR
+========================= */
+.btn-bayar {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    font-size: 18px;
+    background: #2f855a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-bayar:hover {
+    background: #22543d;
+}
+
+.btn-bayar:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+}
+
+.empty-cart {
+    text-align: center !important;
+    padding: 25px 0;
+    font-style: italic;
+    color: #718096;
+    background: #f9fafb;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .kasir-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .kasir-right {
+        position: relative;
+        top: auto;
+    }
+}
+/* === AUTO HIGHLIGHT INPUT BAYAR === */
+.highlight-bayar {
+    border: 3px solid #38a169;
+    box-shadow: 0 0 0 3px rgba(56, 161, 105, 0.25);
+    transition: 0.2s ease-in-out;
+}
+
+.highlight-bayar:focus {
+    border-color: #2f855a;
+    box-shadow: 0 0 0 4px rgba(47, 133, 90, 0.35);
+}

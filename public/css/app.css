@@ -1,0 +1,431 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+}
+
+/* ======================
+   JUDUL HALAMAN
+====================== */
+.content h2 {
+    margin-top: 0;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* ======================
+   SIDEBAR
+====================== */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #2f855a;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-logo {
+    padding: 22px 16px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.logo-main {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.logo-sub {
+    margin-top: 4px;
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+/* ======================
+   MENU
+====================== */
+.sidebar a {
+    color: white;
+    margin: 2px 8px;
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    transition: background 0.2s ease;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255,255,255,0.12);
+    padding-left: 28px;
+}
+
+.sidebar a {
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.sidebar a.active::before {
+    content: '';
+    width: 4px;
+    height: 100%;
+    background-color: #68d391;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.sidebar a.active {
+    background-color: rgba(255,255,255,0.18);
+    font-weight: 600;
+}
+
+
+
+/* ======================
+   LOGOUT
+====================== */
+.logout-form {
+    margin-top: auto;
+    padding: 20px;
+}
+
+.btn-logout {
+    width: 100%;
+    background-color: #c53030;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background-color: #9b2c2c;
+}
+
+/* ======================
+   LOGOUT
+====================== */
+
+.logout-form {
+    margin-top: auto;
+    padding: 16px;
+}
+
+.btn-logout {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.btn-logout:hover {
+    background: rgba(255,80,80,0.85);
+}
+
+
+/* ======================
+   KONTEN UTAMA
+====================== */
+.content {
+    margin-left: 250px;
+    padding: 25px;
+}
+
+/* HEADER DAFTAR PRODUK */
+.header-produk {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.header-produk h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.header-action {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.header-action input[type="text"] {
+    padding: 8px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #16a34a;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 9999;
+}
+.toast.show {
+    opacity: 1;
+    transform: translateY(-5px);
+}
+.btn-cart {
+    background-color: #2f855a;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-cart:hover {
+    background-color: #276749;
+}
+
+/* ======================
+   TABEL PRODUK
+====================== */
+.produk-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.produk-table th,
+.produk-table td {
+    border: 1px solid #e2e2e2;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.produk-table th {
+    background-color: #2f855a;
+    color: white;
+    font-weight: normal;
+}
+
+.produk-table td:nth-child(2) {
+    text-align: left;
+}
+
+/* ======================
+   INPUT & SELECT
+====================== */
+.produk-table select {
+    padding: 5px;
+    border-radius: 4px;
+}
+
+
+/* ======================
+   DROPDOWN SATUAN 
+====================== */
+.satuan-select {
+    width: 100px;
+    height: 36px;
+    padding: 4px 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+/* saat focus */
+.satuan-select:focus {
+    outline: none;
+    border-color: #2f855a;
+    box-shadow: 0 0 0 2px rgba(47, 133, 90, 0.15);
+}
+
+/* ======================
+   TABEL KELOLA PRODUK
+====================== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+.table th,
+.table td {
+    border: 1px solid #e2e2e2;
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.table th {
+    background-color: #2f855a;
+    color: white;
+    font-weight: normal;
+}
+
+.table td:nth-child(2) {
+    text-align: left;
+}
+
+.qty-input {
+    width: 60px;
+    height: 36px;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid #cbd5e0;
+}
+
+/* ======================
+   KATEGORI BADGE
+====================== */
+.badge-kategori {
+    background-color: #bee3f8;
+    color: #1a365d;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+/* ======================
+   BUTTON UMUM (CRUD)
+====================== */
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #2f855a;
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #276749;
+}
+
+.btn-warning {
+    background-color: #ecc94b;
+    color: #1a202c;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #d69e2e;
+}
+
+.btn-danger {
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #c53030;
+}
+/* ======================
+   BUTTON AKSI
+====================== */
+
+.btn-add {
+    padding: 6px 12px;
+    background-color: #edf2f7;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-add:hover {
+    background-color: #e2e8f0;
+}
+.alert-success {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+button.btn-bayar {
+    width: 100px;
+    margin-top: 15px;
+    padding: 10px 0;
+
+    background-color: #2f855a !important;
+    color: #ffffff !important;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    border: none !important;
+    border-radius: 8px;
+
+    cursor: pointer;
+    letter-spacing: 1px;
+
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+button.btn-bayar:hover {
+    background-color: #276749 !important;
+}
+
+button.btn-bayar:active {
+    transform: scale(0.98);
+}
+/* ======================
+   BUTTON SECONDARY
+====================== */
+.btn-secondary {
+    margin-top: 25px;
+    background-color: #e6f4ec; /* hijau muda */
+    color: #2f855a;
+    padding: 11px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border: 2px solid #2f855a;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-secondary:hover {
+    background-color: #c6ebd8;
+}
